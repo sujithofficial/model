@@ -1,0 +1,84 @@
+  ELASTIC BLOCK STORAGE(EBS):
+
+Amazon Elastic Block Store (EBS) is a block storage system used to store persistent data. 
+Amazon EBS is suitable for EC2 instances by providing highly available block level storage volumes. 
+It has three types of volume, i.e. General Purpose (SSD), Provisioned IOPS (SSD), and Magnetic.
+
+Amazon Elastic Block Store (Amazon EBS) is an easy-to-use, scalable, high-performance block-storage (at any scalable) service designed for Amazon Elastic Compute Cloud (Amazon EC2).
+
+You can use EBS volumes for creating file systems, storing databases, or running applications
+	
+Each account will be limited to 20 EBS volumes. 
+For a requirement of more than 20 EBS volumes, contact Amazon’s Support team. 
+We can attach up to 20 volumes on a single instance and each volume ranges from 1GB to 1TB in size.
+
+Large amount of data are stored in the storage in the form of blocks. e.g(harddisk)
+works based on (A.Z)         
+snapshot-nothing but backup
+
+Root volume-Main directory
+
+Amazon EBS Benefits
+	-Reliable and secure storage 
+	-Higher performance 
+	-Easy data backup
+
+Types:
+Solid state drive (SSD) volumes
+	-General Purpose SSD volumes)	
+		gp3,gp2 	
+	-Provisioned IOPS SSD volumes
+		io2,io1     	
+	
+Hard disk drive (HDD) volumes
+	-Throughput Optimized HDD volumes
+	-Cold HDD volumes
+	-Magnetic
+
+Reliable and secure storage − Each of the EBS volume will automatically respond to its Availability Zone to protect from component failure.
+
+Secure − Amazon’s flexible access control policies allows to specify who can access which EBS volumes. Access control plus encryption offers a strong defense-in-depth security strategy for data.
+
+Higher performance − Amazon EBS uses SSD technology to deliver data results with consistent I/O performance of application.
+
+Easy data backup − Data backup can be saved by taking point-in-time snapshots of Amazon EBS volumes.
+
+There are three types of volumes:
+  1.SSD-solid state drive (storage very fast access and latency).(charge-(more) ROOT VOLUME-SSD) e.g-(pendrive,memory card)
+  2.HDD-hard disk drive (storage more very slow latency).(charge-(less) backup,warehouse-Hdd
+  3.Magnetic
+
+1GB -65000 GB (SSD OR HDD)-Raw volume means(unused)
+Allocation of trans and sector -(partitions)
+(IOPS)-Input output persecond
+
+(For viewing the volume)
+command-lsblk
+
+Volume- create volume- volume type (general purpose ssd) 1gb
+
+(Get 1gb volume and attach in same A.Z)
+
+volume select(1gb) - actions -attach volume
+
+Instance - connect - switch to root user -(command) 
+sudo su -
+lsblk
+file -s /dev/xvda
+file -s /dev/xvdf
+(unused file) /dev/xvdf :data (raw volume no data)
+mkfs -t xfs /dev/xvdf (to create the file system)
+file -s /dev/xvdf (to check the file created)
+mkdir newvolume   (to create the directory)
+mount /dev/xvdf newvolume (mount to tell the kernal to use 1gb)
+df -H (to check it is mounted or not)
+cd newvolume
+touch file1 file2 file3
+ls
+volume- select 1gb - actions create snapshot- name create- launch one more instance -(AZ) IN (1B)
+Snapshot- to create the volume using this snapshot
+
+(actions)- create volume - A.Z in 1b
+Volumes - 1 gb volume available in 1b - select - action - attach volume - select instance - attach
+(EC2) - 1b - connect - same command as previous one (modify in instance a not reflected in 1b)
+charged one- (so delte all the created services)

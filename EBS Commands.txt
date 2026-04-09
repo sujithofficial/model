@@ -1,0 +1,65 @@
+Create Server-A
+Attach EBS Volume 1GB to Server-A
+
+Goto SSH
+
+$ sudo su -
+
+# lsblk
+
+# file -s /dev/xvdfb (What kind of file system) -- (after the above comment it will show below detail)
+
+#data
+
+# mkfs -t ext4 /dev/xvdb (Make File System)
+Above comment is act like format the EBS Volume.
+Convert the data volume (RAW Volume) into ext4 format
+
+# mkdir AWS	(Make Directory)
+
+# mount /dev/xvdf AWS  (Mount the Directory) 
+
+# ls
+
+# cd AWS  (Change Directory from root to rp08) 
+
+# touch 1 2 3 4 5 
+
+# ls (List)
+
+# lsblk (List Block Storage)
+
+# cd
+
+# umount AWS (Unmount the Directory)
+
+----------------------------------------------------------------------------
+Server-B
+
+Launch Server-B
+
+Attach the same EBS Volume into Server-B
+
+$ sudo su -
+
+# lsblk
+# file -s /dev/xvdb  (What kind of file system)
+after the above comment it will show What kind of file system, it will show the format ext4)
+
+#mkdir AWS	(Make Directory)
+
+# mount /dev/xvdf AWS  (Mount the Directory) 
+
+# ls
+
+# cd AWS  (Change Directory from root to rp08) 
+
+# touch AA BB CC DD EE (Create empty files)
+
+# ls(list)
+
+Now it will show 1 2 3 4 5 AA BB CC DD EE 
+
+# cd
+
+# umount AWS (Unmount the Directory)

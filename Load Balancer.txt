@@ -1,0 +1,19 @@
+Elastic Load Balancing:
+
+A load balancer serves as the single point of contact for clients.
+Elastic Load Balancing (ELB) automatically distributes incoming application traffic across multiple targets and virtual appliances in one or more Availability Zones (AZs).This increases the availability of your application.
+
+Distribute network traffic to improve application scalability.
+
+Types of Load Balancer:
+	-Application Load Balancer
+
+	-Gateway Load Balancer
+
+	-Network Load Balancer 
+
+Application Load Balancer:
+An Application Load Balancer makes routing decisions at the application layer (HTTP/HTTPS), supports path-based routing, and can route requests to one or more ports on each container instance in your cluster. Application Load Balancers support dynamic host port mapping.
+
+Network Load Balancer
+A Network Load Balancer makes routing decisions at the transport layer (TCP/SSL).

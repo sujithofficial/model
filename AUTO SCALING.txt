@@ -1,0 +1,30 @@
+Auto Scaling:
+AWS Auto Scaling monitors your applications and automatically adjusts capacity to maintain steady, predictable performance at the lowest possible cost. Using AWS Auto Scaling, it’s easy to setup application scaling for multiple resources across multiple services in minutes.
+
+Autoscaling is a cloud computing feature that enables organizations to scale cloud services such as server capacities or virtual machines up or down automatically, based on defined situations such as traffic or utilization levels.
+
+What is the purpose of Auto Scaling in AWS?
+AWS Auto Scaling continually monitors your applications to make sure that they are operating at your desired performance levels. 
+When demand spikes, AWS Auto Scaling automatically increases the capacity of constrained resources so you maintain a high quality of service
+
+Two types of scaling
+1.horizontial-capability to automatically add systems/instances in a distributed manner inorder to handle an increase in load
+2.vertical-is scale by adding more power(cpu)(ram) to an existing machine
+
+Benefits:
+	-SETUP SCALING QUICKLY
+	-MAKE SMART SCALING DECISIONS
+	-AUTOMATICALLY MAINTAIN PERFORMANCE
+	-PAY ONLY FOR WHAT YOU NEED
+	-FULLY MANAGED
+
+
+	
+
+
+
+
+
+
+
+             

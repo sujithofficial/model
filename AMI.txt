@@ -1,0 +1,21 @@
+Amazon Machine Image (AMI):
+
+An Amazon Machine Image (AMI) is a supported and maintained image provided by AWS that provides the information required to launch an instance. 
+You must specify an AMI when you launch an instance. You can launch multiple instances from a single AMI when you require multiple instances with the same configuration. 
+You can use different AMIs to launch instances when you require instances with different configurations.
+
+AMI Types:
+	-Amazon EBS-backed AMI
+	
+	-Amazon instance store-backed AMI
+
+
+You can select an AMI to use based on the following characteristics:
+	-Region (see Regions and Zones)
+	-Operating system
+	-Architecture (32-bit or 64-bit)
+	-Launch permissions
+	-Storage for the root device
+
+Can an AMI be shared?
+You can copy the AMI and then share it or launch it in a new Region
